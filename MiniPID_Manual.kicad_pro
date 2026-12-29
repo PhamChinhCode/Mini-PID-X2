@@ -63,10 +63,10 @@
           "min_clearance": 0.3,
           "min_island_area": 10.0,
           "min_thickness": 0.4,
-          "pad_connection": 2,
-          "remove_islands": 0,
+          "pad_connection": 1,
+          "remove_islands": 2,
           "thermal_relief_gap": 0.3,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_spoke_width": 1.0
         }
       },
       "diff_pair_dimensions": [
@@ -645,7 +645,7 @@
     "netclass_patterns": [
       {
         "netclass": "PWR_HI",
-        "pattern": "/VIN"
+        "pattern": "VIN"
       },
       {
         "netclass": "PWR_HI",
@@ -693,11 +693,11 @@
       },
       {
         "netclass": "USB",
-        "pattern": "/USB_D+"
+        "pattern": "USB_D+"
       },
       {
         "netclass": "USB",
-        "pattern": "/USB_D-"
+        "pattern": "USB_D-"
       },
       {
         "netclass": "USB",
@@ -880,7 +880,7 @@
         "uuid": "60c16c47-36e7-496c-9f28-429b37e69d79"
       }
     ],
-    "used_designators": "#FLG46,R30-32,#PWR47,#PWR106-107,LED3-5",
+    "used_designators": "#FLG46,R30-32,#PWR46-47,#PWR106-107,LED3-5,JP1-4",
     "variants": []
   },
   "sheets": [
